@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  /* Buddhist Blue — wisdom & universal compassion + Magar blue field */
+  --color-primary: #1A3A8A;
+  --color-primary-light: #2B52B4;
+  --color-primary-dark: #122968;
+
+  /* Buddhist Orange/Saffron — wisdom of the Buddha's teachings */
+  --color-saffron: #E8820C;
+  --color-saffron-light: #F5A623;
+  --color-saffron-dark: #C26A00;
+
+  /* Buddhist Yellow — the Middle Path */
+  --color-gold: #E5A819;
+  --color-gold-light: #F0C040;
+  --color-gold-dark: #C08E10;
+
+  /* Buddhist/Magar Red — bravery, blessings of practice */
+  --color-red: #CC2936;
+  --color-red-light: #E04450;
+  --color-red-dark: #A31D28;
+
+  /* Deep navy — derived from Buddhist blue for dark backgrounds */
+  --color-dark: #0F1B4C;
+  --color-dark-light: #1C2D66;
+
+  --color-gray-50: #F8FAFC;
+  --color-gray-100: #F1F5F9;
+  --color-gray-200: #E2E8F0;
+  --color-gray-300: #CBD5E1;
+  --color-gray-400: #94A3B8;
+  --color-gray-500: #64748B;
+  --color-gray-600: #475569;
+  --color-gray-700: #334155;
+  --color-gray-800: #1E293B;
+  --color-gray-900: #0F172A;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
